@@ -44,7 +44,7 @@
  - [ADDED]	Option to chnage the theme from Settings Panel.
  - [REMOVED]	Playlist Reorder codes.
 
-## Triton Player 1.2 [May 2011]
+## Triton Player 1.2.0 [May 2011]
  - [REMOVED]	Logging platform as it seemed surplus.
  - [ADDED]	Save settings and default playlist on ALT + F4.
  - [CHANGED]	Localization String in en_US updated.
